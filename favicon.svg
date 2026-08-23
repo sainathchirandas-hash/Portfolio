@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0f172a"/>
+  <!-- Microchip Body -->
+  <rect x="18" y="18" width="28" height="28" rx="6" fill="#0284c7" stroke="#38bdf8" stroke-width="2"/>
+  <!-- Circuit Nodes & Traces -->
+  <path d="M18 24H8M18 32H8M18 40H8M46 24H56M46 32H56M46 40H56M24 18V8M32 18V8M40 18V8M24 46V56M32 46V56M40 46V56" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+  <!-- Central Core Indicator -->
+  <circle cx="32" cy="32" r="5" fill="#f8fafc"/>
+  <circle cx="32" cy="32" r="2.5" fill="#0284c7"/>
+</svg>
